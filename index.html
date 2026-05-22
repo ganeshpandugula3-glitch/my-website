@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Website</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#111;
+            color:white;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            background:#000;
+            padding:20px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav h1{
+            color:cyan;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        nav ul li button{
+            padding:10px 15px;
+            border:none;
+            background:cyan;
+            color:black;
+            font-weight:bold;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        nav ul li button:hover{
+            background:white;
+        }
+
+        /* SECTIONS */
+
+        section{
+            display:none;
+            padding:60px 20px;
+            text-align:center;
+            min-height:80vh;
+        }
+
+        #home{
+            display:block;
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:cyan;
+            font-size:40px;
+        }
+
+        p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .card{
+            background:#222;
+            padding:20px;
+            margin:20px auto;
+            width:300px;
+            border-radius:15px;
+            box-shadow:0 0 10px cyan;
+        }
+
+        .btn{
+            padding:12px 20px;
+            border:none;
+            background:orange;
+            color:white;
+            font-size:16px;
+            border-radius:10px;
+            cursor:pointer;
+        }
+
+        .btn:hover{
+            background:red;
+        }
+
+        footer{
+            background:black;
+            text-align:center;
+            padding:20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h1>Ganesh Site</h1>
+
+        <ul>
+            <li><button onclick="showSection('home')">Home</button></li>
+
+            <li><button onclick="showSection('about')">About</button></li>
+
+            <li><button onclick="showSection('projects')">Projects</button></li>
+
+            <li><button onclick="showSection('contact')">Contact</button></li>
+        </ul>
+
+    </nav>
+
+    <!-- HOME -->
+
+    <section id="home">
+
+        <h2>Welcome Ganesh 👋</h2>
+
+        <p>This is my professional website.</p>
+
+        <button class="btn" onclick="alert('Welcome To My Website')">
+            Click Me
+        </button>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Junior Web Developer learning
+            HTML CSS JavaScript and React.
+        </p>
+
+        <div class="card">
+            <h3>Skills</h3>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <h3>Movie App</h3>
+            <p>Search movies online.</p>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio design.</p>
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: ganesh@example.com</p>
+
+        <button class="btn"
+        onclick="window.open('https://github.com')">
+
+            Open GitHub
+
+        </button>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Ganesh Website</p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function showSection(sectionId){
+
+            let sections =
+            document.querySelectorAll("section")
+
+            sections.forEach(section => {
+                section.style.display = "none"
+            })
+
+            document.getElementById(sectionId)
+            .style.display = "block"
+        }
+
+    </script>
+
+</body>
+</html>
+
